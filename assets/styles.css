@@ -115,3 +115,32 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .form-hint{font-size:13px;color:#66777b;line-height:1.55}.form input:focus,.form select:focus,.form textarea:focus{outline:3px solid rgba(20,127,115,.18);border-color:#147f73}
 @media(max-width:850px){.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi-grid{grid-template-columns:1fr}.cta-inline{align-items:flex-start;flex-direction:column}}
 @media(max-width:560px){.area-links{grid-template-columns:1fr}.process-grid{grid-template-columns:1fr}}
+
+
+/* V9.1 navigation stability patch: predictable responsive navigation at all widths */
+.header{isolation:isolate}
+.nav{position:relative;min-width:0}
+.navlinks{flex:0 1 auto;min-width:0;white-space:nowrap}
+.navlinks a{flex:0 0 auto}
+.nav>.btn{flex:0 0 auto;white-space:nowrap}
+.menu-toggle{flex:0 0 auto;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;line-height:1}
+.menu-toggle:hover,.menu-toggle:focus-visible{background:var(--mint)}
+@media(max-width:1240px){
+ .nav{height:72px}
+ .menu-toggle{display:inline-flex}
+ .nav>.btn{display:none}
+ .navlinks{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;z-index:25;white-space:normal;flex-direction:column;align-items:stretch;gap:0;padding:10px 18px 16px;background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;box-shadow:0 16px 32px rgba(16,43,54,.14);max-height:calc(100vh - 90px);overflow-y:auto}
+ .navlinks.open{display:flex}
+ .navlinks a{display:block;padding:12px 4px;border-bottom:1px solid #edf2f1}
+ .navlinks a:last-child{border-bottom:0}
+ .navlinks a.active:after,.navlinks a:hover:after{display:none}
+}
+@media(max-width:680px){
+ .nav{height:68px}
+ .navlinks{top:calc(100% + 1px);left:-15px;right:-15px;border-left:0;border-right:0;border-radius:0 0 12px 12px}
+ body.nav-open .mobile-cta{display:none}
+}
+@media(min-width:1241px){
+ .menu-toggle{display:none!important}
+ .navlinks{display:flex!important;position:static;box-shadow:none;border:0;padding:0;overflow:visible;max-height:none}
+}
