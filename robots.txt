@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://altiscommercialclean.com.au/sitemap.xml
