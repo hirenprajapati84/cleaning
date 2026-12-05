@@ -1,43 +1,34 @@
-# Altis Commercial Cleaning website
+# Altis Commercial Cleaning website — Version 9
 
-A static, responsive website for GitHub Pages. Public positioning covers recurring commercial cleaning contracts and one-off commercial cleaning jobs. It presents Altis as the customer's cleaning provider and point of contact.
+## Deploy to the existing GitHub Pages project site
+1. Download and extract the ZIP.
+2. Open the existing `cleaning` repository in GitHub Desktop.
+3. Replace the repository contents with the contents of this folder. Keep the hidden `.git` folder.
+4. Commit the changes to `main` and push to GitHub.
+5. Keep GitHub Pages configured to deploy from `main` / root.
+6. Test `https://hirenprajapati84.github.io/cleaning/` and the custom domain after DNS/HTTPS configuration.
 
-## Website structure
-- Main pages: Home, Services, Industries, Locations, About and Contact.
-- Dedicated service pages covering office, strata, medical, warehouse, retail, education, washroom hygiene, floor/window maintenance, one-off cleaning, builders cleaning, deep cleaning, carpet cleaning, window cleaning, pressure cleaning, gym cleaning and hospitality cleaning.
-- Local pages for 77 selected towns and suburbs grouped into four service clusters within an approximate 100 km radius of Mittagong.
-- `assets/` contains the stylesheet, navigation/form script and favicon.
-- `robots.txt`, `sitemap.xml` and `llms.txt` support crawler discovery and machine-readable context.
+## Before treating the site as production-ready
+- Replace `YOUR-BUSINESS-EMAIL@example.com` in `contact.html` with a monitored business email.
+- Configure a secure server-side form endpoint (Formspree, Basin or another provider) and test successful delivery, spam protection and error states. The current form is an email-preparation fallback only.
+- Add and verify the business phone number if it is to be displayed.
+- Confirm the legal entity/business details, privacy notice (the included page is an unapproved draft and is not linked or indexed), insurance and any credentials before making public claims.
+- Add real site, team and cleaning-operation photographs with permission and descriptive alt text. Do not use invented client logos, testimonials or project images.
+- Verify service capability for medical, childcare, high-access, hazardous, specialist floor and other regulated work before accepting or promoting those jobs.
+- Connect Google Search Console and Bing Webmaster Tools, verify the domain, submit `/sitemap.xml`, and inspect important URLs.
+- Set up analytics and conversion events for quote-form submissions, phone clicks and email clicks after consent/privacy review.
+- Create/verify the Google Business Profile only with accurate eligibility, business name, address/service-area settings and contact details.
 
-## Before publishing
-1. Replace `YOUR-EMAIL@example.com` in `contact.html` with the correct business email.
-2. Add and verify the real business phone number and email.
-3. Confirm each advertised service, location, specialist capability and availability.
-4. Add genuine photos of completed work and the actual team, with permission.
-5. Add real customer reviews only with permission; never publish invented testimonials.
-6. The current contact form uses `mailto:` and opens the visitor's email app. Connect a form provider for reliable web-based lead capture.
-7. Add verified business details and any relevant insurance, licences, training or qualifications only where current and accurate.
+## Included strategy document
+- `MARKETING-SEO-AI-GROWTH-PLAN.md` — customer segments, keyword themes, local SEO, AI search readiness, conversion process, 90-day content plan, paid/direct marketing and measurement dashboard.
 
-## GitHub Pages
-1. Create a GitHub repository.
-2. Upload the contents of this folder to the repository root.
-3. In repository Settings → Pages, select deployment from the `main` branch and `/ (root)`.
-4. Add `altiscommercialclean.com.au` as the custom domain in GitHub Pages.
-5. Configure DNS with your domain registrar using GitHub's current custom-domain instructions.
-6. Enable HTTPS once DNS has propagated.
+## What changed in V9
+- Repositioned the homepage around professionally managed recurring commercial cleaning contracts.
+- Clarified the regional catchment: Southern Highlands plus selected surrounding NSW regions, approximately 100 km from Mittagong; availability is confirmed site by site.
+- Added service management framework, four regional landing pages, buyer resource centre, enquiry qualification fields and privacy draft.
+- Added consistent navigation, internal links, canonical URLs, Open Graph metadata, XML sitemap, robots.txt and updated `llms.txt`.
+- Added accessible skip link and clearer content hierarchy.
+- Kept existing service and location URLs to avoid unnecessary URL changes.
 
-## SEO launch checklist
-- Verify the domain in Google Search Console and Bing Webmaster Tools.
-- Submit `https://altiscommercialclean.com.au/sitemap.xml`.
-- Verify the Google Business Profile and keep business name, service area, phone and website consistent.
-- Use the same business name, phone and service area across the website, directories and profiles.
-- Add original photos, useful project examples and genuine reviews.
-- Add helpful service-specific answers based on real operating capability.
-- Keep location pages only for areas genuinely served. The town pages include distinct local context and service information; continue improving them with genuine local project examples, photos, FAQs and verified service coverage. Do not create thin doorway pages for suburbs not covered.
-- Monitor Search Console indexing, impressions, clicks, search queries and page-level performance.
-- Improve pages based on actual customer questions and search data.
-
-The website includes semantic HTML, page-specific titles and descriptions, canonical URLs, Open Graph metadata, internal links, structured data on selected pages, an XML sitemap, robots.txt and llms.txt. These help crawlers understand the site but do not guarantee rankings or AI citations.
-
-## Service area page governance
-The 100 km catchment is an approximate geographic radius from Mittagong, not a guaranteed travel boundary. Confirm each location, job size, access and availability before accepting work. Review the list against actual operational capacity before launch. Do not create fake local offices, addresses, phone numbers, testimonials or local project claims.
+## Important SEO note
+The 81 existing location pages are retained to preserve URLs. Review them in Search Console after launch. Keep pages indexed only where they provide genuinely useful, locally specific information; consolidate or noindex thin/overlapping pages rather than expanding location pages in bulk. No website can guarantee a top-10 ranking or inclusion in AI-generated answers.
