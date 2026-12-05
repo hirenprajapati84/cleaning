@@ -144,3 +144,59 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
  .menu-toggle{display:none!important}
  .navlinks{display:flex!important;position:static;box-shadow:none;border:0;padding:0;overflow:visible;max-height:none}
 }
+
+
+/* V10 contact, imagery, accessibility and interaction refinement */
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;background:#fff;color:#102b36;padding:10px 14px;border-radius:8px}
+.skip-link:focus{left:12px}
+.hero-card{overflow:hidden;padding:0}
+.hero-photo{display:block;width:100%;height:220px;object-fit:cover;object-position:60% 42%;border-radius:16px;margin-bottom:18px}
+.hero-card h3,.hero-card ul{margin-left:24px;margin-right:24px}
+.hero-card h3{margin-top:0}
+.hero-card ul{margin-bottom:20px}
+.image-disclaimer{font-size:10px;line-height:1.4;color:#d1e0dd;margin:0 22px 16px;opacity:.85}
+.content-photo-section{padding-top:0;padding-bottom:44px}
+.photo-feature{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.photo-feature img{width:100%;max-height:340px;object-fit:cover;border-radius:18px;box-shadow:var(--shadow)}
+.photo-feature figcaption{max-width:230px;color:var(--muted);font-size:11px;line-height:1.5}
+.contact-hero{background:linear-gradient(115deg,rgba(16,43,54,.98),rgba(23,70,83,.92)),url('images/altis-commercial-cleaning-team.webp') center 45%/cover no-repeat}
+.contact-hero h1{max-width:850px}
+.contact-hero p{max-width:760px}
+.contact-section{padding-top:48px}
+.contact-grid{grid-template-columns:.85fr 1.15fr;align-items:start;gap:24px}
+.contact-panel{position:relative;overflow:hidden}
+.contact-photo{display:block;width:100%;height:220px;object-fit:cover;object-position:60% 42%;border-radius:14px;margin-bottom:22px}
+.contact-panel h2{color:#fff;line-height:1.2}
+.contact-panel h3{color:#fff;font-size:17px;margin:22px 0 10px}
+.next-steps{padding-left:20px;color:#d6e4e1}
+.next-steps li{padding:0 0 12px 4px;font-size:13px}
+.next-steps strong{color:#fff}
+.contact-area-note{border-top:1px solid rgba(255,255,255,.2);padding-top:15px;font-size:12px!important}
+.lead-form{padding:30px;background:#fff;box-shadow:var(--shadow)}
+.form-intro{color:var(--muted);font-size:14px;margin:0 0 20px}
+.form-step{border:0;border-top:1px solid var(--line);padding:16px 0 4px;margin:0}
+.form-step h3{font-size:16px;color:var(--navy);margin:0 0 8px}
+.form-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.form .field{min-width:0}
+.form .field-full{grid-column:1/-1}
+.form label{font-size:12px;color:#2b424a;margin:12px 0 6px}
+.form input,.form select,.form textarea{font-size:14px;min-height:46px}
+.form textarea{min-height:112px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:3px solid rgba(20,127,115,.18);border-color:#147f73}
+.form-consent{display:flex;align-items:flex-start;gap:10px;margin:18px 0 10px;font-size:12px;line-height:1.5}
+.form-consent input{width:18px;height:18px;min-height:18px;margin-top:2px;flex:0 0 auto}
+.form-consent label{margin:0;font-weight:500}
+.form-consent a{color:var(--teal);text-decoration:underline}
+.form-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.form-status{min-height:24px;font-size:13px;line-height:1.5;margin:12px 0 4px;padding:0}
+.form-status.error{color:#a12626;background:#fff3f2;border-left:3px solid #b42318;padding:10px 12px}
+.form-status.success{color:#146c43;background:#effaf3;border-left:3px solid #198754;padding:10px 12px}
+.form-status.info{color:#31525b}
+.form-submit{width:100%;border-radius:10px;margin-top:8px;min-height:50px}
+.form-submit:disabled{opacity:.65;cursor:wait;transform:none}
+.form-footnote{font-size:11px;color:var(--muted);margin:12px 0 0}
+.contact-faq{max-width:880px}
+.contact-faq h2{color:var(--navy);margin:0 0 18px}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}.contact-panel{order:0}.lead-form{order:1}.photo-feature{grid-template-columns:1fr}.photo-feature figcaption{max-width:none}}
+@media(max-width:680px){.hero-photo{height:190px}.contact-photo{height:190px}.lead-form{padding:20px}.form-fields{grid-template-columns:1fr}.form .field-full{grid-column:auto}.contact-section{padding-top:32px}.photo-feature img{max-height:260px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}

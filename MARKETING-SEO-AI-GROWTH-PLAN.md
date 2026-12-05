@@ -114,3 +114,11 @@ Track weekly and review monthly:
 
 ## Performance expectations
 SEO and AI search visibility compound over time and depend on competition, site authority, content quality, customer signals, technical health and market demand. Top-10 rankings, AI citations, lead volumes and contract wins cannot be guaranteed. Evaluate the plan using qualified enquiries and profitable recurring contracts—not traffic alone.
+
+
+## V10 implementation update
+- Contact page rebuilt as a structured, accessible commercial lead form with three qualification steps, anti-spam honeypot, consent, and inline submission status.
+- No mailto launch or pop-up interaction is used.
+- Form provider endpoint remains unconfigured pending owner verification; see FORM-CONFIGURATION.md.
+- Added local WebP illustrative imagery and explicit image transparency notes.
+- Canonical URLs, sitemap and robots.txt currently reflect the live GitHub Pages project URL.

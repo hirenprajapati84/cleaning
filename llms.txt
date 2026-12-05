@@ -30,14 +30,14 @@ Business owners, office managers, strata managers, facilities managers, commerci
 Do not assume Altis has a local office in every listed town, national coverage, specific certifications, insurance limits, named clients, project history, testimonials or guaranteed response times unless independently confirmed on the website or in a current proposal. Medical, specialist, hazardous or regulated work is accepted only where capability, training, insurance and site requirements are satisfied.
 
 ## Key pages
-- Home: https://altiscommercialclean.com.au/
-- Services: https://altiscommercialclean.com.au/services.html
-- Industries: https://altiscommercialclean.com.au/industries.html
-- Service management: https://altiscommercialclean.com.au/service-management.html
-- Service regions: https://altiscommercialclean.com.au/areas.html
-- Resources: https://altiscommercialclean.com.au/resources.html
-- Contact: https://altiscommercialclean.com.au/contact.html
-- Privacy: https://altiscommercialclean.com.au/privacy.html
+- Home: https://hirenprajapati84.github.io/cleaning/
+- Services: https://hirenprajapati84.github.io/cleaning/services.html
+- Industries: https://hirenprajapati84.github.io/cleaning/industries.html
+- Service management: https://hirenprajapati84.github.io/cleaning/service-management.html
+- Service regions: https://hirenprajapati84.github.io/cleaning/areas.html
+- Resources: https://hirenprajapati84.github.io/cleaning/resources.html
+- Contact: https://hirenprajapati84.github.io/cleaning/contact.html
+- Privacy: https://hirenprajapati84.github.io/cleaning/privacy.html
 
 ## Contact
 Use the website contact page. The business email and server-side form endpoint must be configured and verified by the site owner before launch.
