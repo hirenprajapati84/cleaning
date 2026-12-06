@@ -1,36 +1,21 @@
-# Altis Commercial Cleaning — Website V10
+# ALTIS Commercial Cleaning Website — V11
 
-Complete static website package for the GitHub Pages project site: https://hirenprajapati84.github.io/cleaning/
+Responsive static site for the existing GitHub Pages project URL: https://hirenprajapati84.github.io/cleaning/
 
-## Package contents
-- 116 HTML pages including 81 location pages, 16 service pages, 4 regional pages, resources and core company pages.
-- Responsive CSS and predictable desktop/tablet/mobile navigation.
-- Three optimised local WebP image variants (derived from one original illustrative generated scene).
-- SEO metadata, canonical URLs for the currently published GitHub Pages URL, sitemap.xml, robots.txt and llms.txt.
-- Structured data on relevant pages.
-- Contact form with accessible validation and inline status feedback.
-- Form configuration guide, photo transparency notes, V10 change log and launch checklist.
+## Deploy
+1. Extract this ZIP.
+2. Replace the repository contents with the extracted contents (keep `.git` if using GitHub Desktop).
+3. Commit and push to `main`; GitHub Pages should publish from `main` / root.
+4. Hard refresh the site.
 
-## Deploy to GitHub Pages
-1. Download and extract the ZIP.
-2. Replace the contents of repository `hirenprajapati84/cleaning` with the extracted contents. Keep the hidden `.git` folder if using GitHub Desktop.
-3. Commit to the `main` branch and push.
-4. Confirm GitHub Pages is configured to deploy from `main` / root.
-5. Open https://hirenprajapati84.github.io/cleaning/ and hard-refresh (Ctrl+F5).
+## Mandatory before accepting live enquiries
+- Configure `assets/site-config.js` with a verified Formspree endpoint.
+- Test an enquiry selecting multiple services, weekly budget, and all other key fields.
+- Confirm the received message contains every repeated `job_types[]` value.
+- Confirm privacy notice matches the chosen form provider and business data handling.
 
-## Required before accepting real enquiries
-Follow `FORM-CONFIGURATION.md` to connect Formspree. The form endpoint is deliberately blank until a verified endpoint is supplied. Update `privacy.html` after confirming the provider and legal details.
-
-## Custom domain
-Canonical URLs and sitemap currently use the live GitHub Pages project URL. If the custom domain `altiscommercialclean.com.au` is correctly connected and verified in GitHub Pages, update the canonical base URL in every page, `sitemap.xml`, `robots.txt`, JSON-LD and social metadata together. Do not change only one file.
-
-## Image note
-See `PHOTO-NOTES.md`. The website uses illustrative generated imagery, not verified photos of Altis staff or customer premises. Replace with genuine photos when available and authorised.
-
-## QA checks completed
-- All local HTML links and local assets resolve.
-- HTML page titles and descriptions present.
-- Sitemap excludes noindex privacy page and 404 page.
-- No mailto-based form pop-ups or JavaScript alert/confirm/prompt calls.
-- Navigation is keyboard dismissible with Escape and closes on outside click / link selection.
-- Contact form reports setup state and submission outcome inline.
+## Important
+- The service-area directory defines coverage by region and listed town/suburb.
+- Generated photos are not actual Altis employees, client sites or completed projects. Do not present them as case-study evidence.
+- Specialist services must be checked for capability, access, insurance, qualifications and safe work requirements before being offered.
+- Top Google rankings are not guaranteed. Follow `SEO-AND-LOCAL-LAUNCH-PLAN.md`.

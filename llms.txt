@@ -1,43 +1,20 @@
 # Altis Commercial Cleaning
 
-> Commercial cleaning for businesses, workplaces and managed properties across the Southern Highlands and selected surrounding NSW regions.
+Altis provides commercial cleaning proposals for workplaces, managed properties and commercial facilities across its listed service locations in regional New South Wales, Australia.
 
-## Business summary
-Altis Commercial Cleaning provides commercial cleaning proposals for recurring contracts and selected one-off/project cleaning requirements. The core proposition is a site-specific scope, agreed service schedule, clear communication and quality review arrangements documented in the service agreement.
-
-## Geographic focus
-The service focus is the Southern Highlands and selected surrounding NSW regions within an approximate 100 km radius of Mittagong, NSW. This is an indicative planning catchment, not a guarantee of availability at every address. Confirm each site based on exact location, scope, frequency, timing, access and operational capacity.
-
-## Main service categories
-- Office and workplace cleaning
-- Strata and common-area cleaning
-- Medical and allied-health premises, subject to site requirements and capability
-- Warehouse and industrial workplace cleaning
-- Retail and hospitality cleaning
-- Floor, carpet and window care, subject to site assessment
-- One-off, deep and builders cleaning, subject to scope and availability
-
-## Main audiences
-Business owners, office managers, strata managers, facilities managers, commercial property owners and organisations responsible for one or more premises.
-
-## Service process
-1. Assess the premises and operating requirements.
-2. Define the tasks, frequencies, inclusions, exclusions and assumptions.
-3. Agree the schedule, access arrangements and communication contacts.
-4. Use agreed feedback and quality review arrangements to address issues.
-
-## Important limitations
-Do not assume Altis has a local office in every listed town, national coverage, specific certifications, insurance limits, named clients, project history, testimonials or guaranteed response times unless independently confirmed on the website or in a current proposal. Medical, specialist, hazardous or regulated work is accepted only where capability, training, insurance and site requirements are satisfied.
-
-## Key pages
+## Main pages
 - Home: https://hirenprajapati84.github.io/cleaning/
 - Services: https://hirenprajapati84.github.io/cleaning/services.html
 - Industries: https://hirenprajapati84.github.io/cleaning/industries.html
+- Locations: https://hirenprajapati84.github.io/cleaning/locations.html
 - Service management: https://hirenprajapati84.github.io/cleaning/service-management.html
-- Service regions: https://hirenprajapati84.github.io/cleaning/areas.html
-- Resources: https://hirenprajapati84.github.io/cleaning/resources.html
-- Contact: https://hirenprajapati84.github.io/cleaning/contact.html
-- Privacy: https://hirenprajapati84.github.io/cleaning/privacy.html
+- Request a quote: https://hirenprajapati84.github.io/cleaning/contact.html
 
-## Contact
-Use the website contact page. The business email and server-side form endpoint must be configured and verified by the site owner before launch.
+## Service model
+Recurring commercial cleaning is the primary focus. One-off, periodic, project and specialist cleaning enquiries are also welcomed and assessed according to scope, site conditions, access, capability and availability.
+
+## Service regions
+Southern Highlands; Wollondilly & Macarthur; Illawarra & South Coast; Southern Tablelands. See the locations directory for the listed towns and suburbs. Individual site coverage is confirmed before proposal.
+
+## Enquiries
+The enquiry form supports multiple job types, site details, service frequency, an optional weekly budget range and procurement timing. Online submission is not active until the form endpoint is configured and tested.

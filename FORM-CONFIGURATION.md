@@ -1,17 +1,12 @@
-# Connect the Altis enquiry form (required before launch)
+# Enquiry form configuration
 
-The contact form is now built to submit asynchronously and show inline success/error messages. It does not launch an email application, open pop-ups, or silently claim that a message has been sent.
+The form submits all selected job types as repeated `job_types[]` fields, together with the weekly budget and other site/procurement details.
 
-## Connect Formspree
-1. Create a form at https://formspree.io/ using an email address monitored by Altis.
+1. Create a Formspree form using the monitored Altis enquiry email.
 2. Verify the receiving email address with Formspree.
-3. Copy the form endpoint, which looks like `https://formspree.io/f/xxxxxxxx`.
-4. Open `assets/site-config.js` and set `formEndpoint` to that exact endpoint.
-5. Commit and push the updated file to GitHub Pages.
-6. Submit a real test enquiry and confirm that the notification arrives.
-7. Update `privacy.html` to identify the actual form provider and confirm its data handling, retention and privacy contact details.
+3. Put the endpoint URL in `assets/site-config.js` as `formEndpoint`.
+4. Submit a test enquiry with at least three job types and a weekly budget selection.
+5. Confirm the received email contains every repeated `job_types[]` value and all other fields.
+6. Test an invalid email, missing required field and a failed network submission.
 
-Do not put API secrets, passwords or private tokens in this public repository. A public form endpoint is not a secret.
-
-## Current state
-`formEndpoint` is intentionally blank because Altis has not yet supplied a confirmed form endpoint or monitored enquiry email. Until it is configured, the page will clearly explain that online submission is not connected; it will not pretend to send the enquiry.
+The front-end does not store or send enquiries while the endpoint is blank. This is intentional; connect and test before launch.
