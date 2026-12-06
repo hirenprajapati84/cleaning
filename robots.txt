@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+Sitemap: https://hirenprajapati84.github.io/cleaning/sitemap.xml
