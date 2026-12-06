@@ -242,3 +242,38 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 }
 @media(min-width:1361px){.menu-toggle{display:none!important}.navlinks{display:flex!important;position:static;box-shadow:none;border:0;padding:0;overflow:visible;max-height:none}}
 @media(max-width:680px){.nav{height:68px}.navlinks{left:-15px;right:-15px;border-left:0;border-right:0;border-radius:0 0 12px 12px}body.nav-open .mobile-cta{display:none}}
+
+
+/* V14 quality release: invariant navigation geometry and consistent image framing */
+.header{position:sticky;top:0;z-index:200}
+.nav{position:relative;display:grid!important;grid-template-columns:176px minmax(0,1fr) 160px;align-items:center;gap:12px;min-width:0;justify-content:initial!important}
+.nav>.brand{grid-column:1;min-width:0;justify-self:start;order:initial!important}
+.navlinks{grid-column:2;display:grid!important;grid-template-columns:repeat(8,minmax(0,1fr));align-items:center;justify-items:stretch;gap:0!important;min-width:0;white-space:normal!important;flex:none!important;order:initial!important}
+.navlinks a{display:flex;align-items:center;justify-content:center;min-width:0;min-height:44px;padding:8px 3px!important;text-align:center;font-size:clamp(10px,.82vw,12px)!important;line-height:1.15!important;font-weight:650;white-space:normal;overflow-wrap:anywhere;position:relative;flex:none!important}
+.navlinks a.active{font-weight:750!important}
+.navlinks a.active:after{left:14%;right:14%;bottom:2px;height:2px}
+.nav>.btn{grid-column:3;display:inline-flex!important;justify-self:end;white-space:nowrap;order:initial!important;padding:11px 13px;font-size:12px}
+.menu-toggle{display:none!important;grid-column:3;justify-self:end;order:initial!important}
+.service-hero-photo,.service-photo,.industry-photo,.contact-photo,.photo-feature img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 38%;border-radius:14px}
+.service-hero-photo{aspect-ratio:16/9;max-height:460px;margin:20px 0}
+.service-photo,.industry-photo{aspect-ratio:16/10;min-height:0;max-height:260px}
+.card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 38%}
+.form-submit[hidden],.wizard-next[hidden],.wizard-back[hidden]{display:none!important}
+.form-wizard-controls{align-items:center}
+.form-wizard-controls .wizard-next{margin-left:auto}
+@media(max-width:1200px){
+ .nav{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:12px;height:72px}
+ .nav>.brand{grid-column:1}
+ .menu-toggle{display:inline-flex!important;grid-column:2;align-items:center;justify-content:center;min-width:44px;min-height:44px}
+ .nav>.btn{display:none!important}
+ .navlinks{display:none!important;position:absolute;top:100%;left:0;right:0;z-index:201;grid-column:1/-1;grid-template-columns:1fr!important;justify-items:stretch;gap:0!important;padding:10px 18px 16px;background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;box-shadow:0 16px 32px rgba(16,43,54,.14);max-height:calc(100vh - 80px);overflow-y:auto}
+ .navlinks.open{display:grid!important}
+ .navlinks a{justify-content:flex-start;text-align:left;width:100%;min-height:44px;padding:12px 5px!important;font-size:14px!important;border-bottom:1px solid #edf2f1}
+ .navlinks a.active:after{display:none}
+}
+@media(max-width:680px){.nav{height:66px}.service-hero-photo{aspect-ratio:4/3}.service-photo,.industry-photo{aspect-ratio:16/10}.contact-photo{aspect-ratio:16/9}}
+
+/* V14 mobile overflow guard: prevent decorative or intrinsic elements from creating page-level horizontal scrolling */
+html,body{max-width:100%;overflow-x:clip}
+main,.container{min-width:0;max-width:100%}
+img,svg,video,iframe{max-width:100%}
